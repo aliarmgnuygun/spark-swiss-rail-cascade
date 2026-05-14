@@ -1,0 +1,34 @@
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+
+# Data files (too large for git, but keep folder structure)
+data/**
+!data/
+!data/static/
+!data/delta_tables/
+!data/**/.gitkeep
+*.pb
+*.zip
+
+# Spark
+metastore_db/
+spark-warehouse/
+derby.log
+
+# Delta Lake checkpoints
+checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
